@@ -14,22 +14,26 @@ This project uses a NE555 timer powered by a 5 V supply to make an LED blink rep
 https://github.com/user-attachments/assets/c75b2662-38b6-455f-b3a8-4405e1716710
 
 ## BOM
+- 3x PCB Fabrication 685 Baht
 - NE555:
 https://www.ti.com/lit/ds/symlink/ne555.pdf
-- Resistors: 1kΩ , 10kΩ , 330Ω
+- Resistors: 1kΩ , 10kΩ , 330Ω 
 - Capacitors: 47μF, 10nF , 100nF
 - Red LED
+  
+*Note: The resistors and capacitors values can be changed but the blinking speed with vary.*
 ## Evidence , faults, and contributions
 ### Contributions:
 Majimah:
-- Circuit design and calculations
-- Cutting acrylic and construction
-- Troubleshooting and documentation
-
+- PCB design.
+- PCB fabrication and assembly.
+- Circuit calculations and assigning footprints.
 Donlaphat:
-- Protection circuit and wiring
-- Enclosure and construction
-- Testing and measurement
+- Schematic design and making block diagram.
+- Troubleshooting and documentation.
+- PCB assembly.
+
+
 ### Evidences and faults:
 <img width="1080" height="608" alt="image" src="https://github.com/user-attachments/assets/c77f153b-a630-4e8e-b1d7-b950fe8bb86b" />
 <p align="center"><em>Figure 2. Junction for supply being blocked by capacitors.</em></p>
